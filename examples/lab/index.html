@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DeepGame · Resource Lab</title>
+<link rel="stylesheet" href="../../packs/ui/themes.css"><link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">D</span><div><strong>DEEPGAME</strong><span> RESOURCE LAB</span></div></div><span class="version">v1.0.0　/　OFFLINE</span></header>
+<main>
+<div class="intro"><div><p class="eyebrow">GAME DEVELOPMENT RESOURCES</p><h1>戰鬥美術資源實驗室</h1><p>可重用的 2D 特效、介面主題與遊戲音訊。無需生圖、外部 API 或套件安裝。</p></div><a href="#credits" class="quiet-link">來源與授權 ↓</a></div>
+<div class="layout">
+<section class="effects panel" aria-labelledby="vfx-title">
+<div class="section-header"><div><h2 id="vfx-title">戰鬥動態特效</h2><p>選擇特效與渲染風格</p></div><div class="segmented" role="group" aria-label="渲染風格"><button id="mode-hd" aria-pressed="true">Cinematic</button><button id="mode-pixel" aria-pressed="false">PixelFX</button></div></div>
+<div class="viewport">
+<canvas id="stage" width="800" height="460" aria-label="戰鬥特效預覽"></canvas>
+<div class="stage-top"><span id="stage-mode">HIGH RESOLUTION · CANVAS</span><span id="live-status">READY</span></div>
+<div class="stage-bottom"><strong id="effect-name">Solar crescent</strong><span id="engine-name">Proton · Canvas 2D</span></div>
+</div>
+<div class="effect-grid" role="group" aria-label="選擇特效" id="effects"></div>
+<div class="transport"><button id="trigger" class="action">▶ 播放特效</button><button id="pause" aria-pressed="false">暫停</button><label class="check"><input type="checkbox" id="loop"> 循環預覽</label><label class="quality-label" for="quality">粒子密度</label><select id="quality"><option value="1">High</option><option value=".55">Low</option></select></div>
+<div class="atlas-links"><a href="../../packs/atlases/slash.png" download="slash.png">像素劍氣 PNG 圖集</a><a href="../../packs/atlases/slash.json" download="slash.json">幀資料 JSON</a></div><div class="stats"><span>粒子數 <b id="particles">0</b></span><span>播放時間 <b id="time">0.00s</b></span><span>本機資源 / 無遠端請求</span></div>
+</section>
+<aside class="ui-section panel" aria-labelledby="ui-title">
+<div class="section-header"><div><h2 id="ui-title">遊戲介面</h2><p>同一元件，三種視覺風格</p></div></div>
+<div class="segmented themes" id="themes" role="group" aria-label="UI 主題"><button data-theme="ember" aria-pressed="true">Ember</button><button data-theme="astral" aria-pressed="false">Astral</button><button data-theme="pixel" aria-pressed="false">Pixel</button></div>
+<div class="dg-ui ui-demo" id="ui-preview" data-theme="ember">
+<section class="dg-panel"><div class="profile"><div class="portrait"><img src="../../vendor/game-icons/lorc/crossed-swords.svg" alt=""></div><div><p class="dg-meta">LV. 18　/　VANGUARD</p><h3 class="dg-title">餘燼旅人</h3><p class="dg-meta">冒險者 · 前衛</p></div></div>
+<div class="dg-stat"><span>生命 HP</span><span id="hp-value">78 / 100</span></div><div class="dg-meter" role="progressbar" aria-label="生命" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" id="hp"><span style="--value:78%"></span></div>
+<div class="dg-stat"><span>魔力 MP</span><span id="mp-value">64 / 100</span></div><div class="dg-meter mana" role="progressbar" aria-label="魔力" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" id="mp"><span style="--value:64%"></span></div></section>
+<section class="dg-panel"><div class="inv-head"><h3 class="dg-title">裝備與道具</h3><span class="dg-meta">8 / 12</span></div><div class="dg-slots" id="inventory"></div><div class="item-detail" aria-live="polite"><h4 id="item-name">星辰之刃</h4><p id="item-desc">稀有武器 · 近戰斬擊</p></div><button class="dg-btn primary" id="equip">使用 / 裝備</button> <button class="dg-btn" id="reset-ui">重置</button></section>
+</div>
+<div class="asset-strip"><h3>現成 CC0 美術素材</h3><div id="ready-art" class="asset-grid" aria-label="原始像素 HUD 與圓角圖示"></div><p class="note">Pixel-boy / Sparklin Labs · Nieobie</p></div><p class="note">CSS 主題與原始 CC BY 3.0 圖示可獨立移植，不改動遊戲引擎。</p>
+</aside>
+<section class="audio-section panel" aria-labelledby="audio-title">
+<div class="section-header"><div><h2 id="audio-title">動態音訊混音器</h2><p>Howler + jsfxr · 單一音訊生命週期</p></div><button class="action" id="audio-toggle" aria-pressed="false">啟用音訊</button></div>
+<div class="audio-layout"><div>
+<h3>情境切換</h3><div id="scenes" class="segmented" role="group" aria-label="音訊情境"><button data-scene="calm" aria-pressed="true">探索</button><button data-scene="combat" aria-pressed="false">戰鬥</button><button data-scene="boss" aria-pressed="false">首領</button></div>
+<div class="sliders" id="sliders"></div></div><div>
+<h3>音效試聽</h3><div class="sound-buttons" id="sound-buttons"></div><h3>自己的音樂（選填）</h3><p class="note">只讀取你從本機選取的合法音訊，檔案不會上傳。兩個循環層應有相同長度及對齊的節拍。</p><div class="track"><label for="calm-track">探索層</label><input id="calm-track" type="file" accept="audio/*"></div><div class="track"><label for="combat-track">戰鬥層</label><input id="combat-track" type="file" accept="audio/*"></div><div class="transport"><button id="start-tracks">播放本機音軌</button><button id="clear-tracks">清除</button></div><p id="audio-status" class="note" role="status">音訊初始關閉，未包含任何外部音樂。</p></div></div>
+</section>
+</div>
+<section class="credits" id="credits"><h2>來源與授權</h2><p>PixelFX · MIT；Proton · MIT；Howler · MIT；jsfxr · Unlicense；RIFFWAVE · Public Domain。</p><p>Icons made by Lorc / <a href="https://game-icons.net/" rel="noreferrer">Game-icons.net</a> / <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer">CC BY 3.0</a>。原始 SVG 未修改。</p><p>Rounded icons by Nieobie；Pixel HUD by Pixel-boy / Sparklin Labs，CC0 1.0。原始檔案未修改。</p><p>完整來源、固定版本、檔案雜湊及授權皆保存在 Repo 的 `vendor/` 和 `registry.json`。</p></section>
+</main>
+<script src="../../vendor/proton/proton.min.js"></script><script src="../../vendor/howler/howler.core.min.js"></script><script src="../../vendor/jsfxr/riffwave.js"></script><script src="../../vendor/jsfxr/sfxr.js"></script><script type="module" src="lab.js"></script>
+</body></html>

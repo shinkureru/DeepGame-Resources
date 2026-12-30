@@ -1,0 +1,625 @@
+[
+  {
+    "repo": "game-icons/icons",
+    "upstream": "license.txt",
+    "path": "vendor/game-icons/license.txt",
+    "sha": "5bb4a74c86e8b2a3cdc3baf434cddb568eac8a24",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/broadsword.svg",
+    "path": "vendor/game-icons/lorc/broadsword.svg",
+    "sha": "2ccb199bee87bd44275b532b940cbccfb0116e30",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/checked-shield.svg",
+    "path": "vendor/game-icons/lorc/checked-shield.svg",
+    "sha": "f7de7935b441b6830e0fdac469da304457d100ea",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/crossed-swords.svg",
+    "path": "vendor/game-icons/lorc/crossed-swords.svg",
+    "sha": "38f2a8c74b206fc0285f470c1731e62aa0e310f2",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/crystal-shine.svg",
+    "path": "vendor/game-icons/lorc/crystal-shine.svg",
+    "sha": "74a0903db06229dd5064697fd5af0d2d4fe23473",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/fireball.svg",
+    "path": "vendor/game-icons/lorc/fireball.svg",
+    "sha": "6f99a664a5182e402b8cbff3819a4044ce4b5ccc",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/gem-pendant.svg",
+    "path": "vendor/game-icons/lorc/gem-pendant.svg",
+    "sha": "bb1fa7d45b1dc36aa1d113c33c55c9372eac8302",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/heart-bottle.svg",
+    "path": "vendor/game-icons/lorc/heart-bottle.svg",
+    "sha": "e920c3d5f0c5af5e505c8e674ad11d4a4998efd9",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/lightning-branches.svg",
+    "path": "vendor/game-icons/lorc/lightning-branches.svg",
+    "sha": "31bb811052b6cdbf35ca25983825dd9e1e44e48c",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/magic-swirl.svg",
+    "path": "vendor/game-icons/lorc/magic-swirl.svg",
+    "sha": "10e2d2f501d37bb73d2d72e12b573da8111e48bf",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/sword-wound.svg",
+    "path": "vendor/game-icons/lorc/sword-wound.svg",
+    "sha": "385debb803c8370765c481a6d30f8f5180d45104",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "lorc/wingfoot.svg",
+    "path": "vendor/game-icons/lorc/wingfoot.svg",
+    "sha": "a640ecb02a7a5692d42de3a05cfbc095a5b6ee34",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "game-icons/icons",
+    "upstream": "README.md",
+    "path": "vendor/game-icons/README.md",
+    "sha": "39bf2cabea2489408920ac2c921db4a6b502130d",
+    "ref": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+  },
+  {
+    "repo": "goldfire/howler.js",
+    "upstream": "dist/howler.core.min.js",
+    "path": "vendor/howler/howler.core.min.js",
+    "sha": "3901ac4fa38d37aedbf65b836dab7cdeb0bd6f31",
+    "ref": "1d3053576a860e9854645493ad6c4a72c6cc6e45"
+  },
+  {
+    "repo": "goldfire/howler.js",
+    "upstream": "LICENSE.md",
+    "path": "vendor/howler/LICENSE.md",
+    "sha": "29686f511f6fbe01c49365d7cea7469180fe89b3",
+    "ref": "1d3053576a860e9854645493ad6c4a72c6cc6e45"
+  },
+  {
+    "repo": "chr15m/jsfxr",
+    "upstream": "riffwave.js",
+    "path": "vendor/jsfxr/riffwave.js",
+    "sha": "37df6f08cc96352c30f7a1a05d72117752567d27",
+    "ref": "b7b6aa27d62f8f356db267276bf54b451555c49d"
+  },
+  {
+    "repo": "chr15m/jsfxr",
+    "upstream": "sfxr.js",
+    "path": "vendor/jsfxr/sfxr.js",
+    "sha": "9641b790c2195b1da8fd61834d05034206f73a5c",
+    "ref": "b7b6aa27d62f8f356db267276bf54b451555c49d"
+  },
+  {
+    "repo": "chr15m/jsfxr",
+    "upstream": "UNLICENSE",
+    "path": "vendor/jsfxr/UNLICENSE",
+    "sha": "6d9eabbb7579f19b207be0e7ed52548ffdb32c90",
+    "ref": "b7b6aa27d62f8f356db267276bf54b451555c49d"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "LICENSE",
+    "path": "vendor/nieobie/LICENSE",
+    "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "README.md",
+    "path": "vendor/nieobie/README.md",
+    "sha": "aea3fec730ee0f014e1723fbe12cfdf036fc28b3",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/1-game/heart-break.svg",
+    "path": "vendor/nieobie/svg/no-padding/1-game/heart-break.svg",
+    "sha": "b4e0a660169f6b086879b05c78f5ff3af809878a",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/1-game/heart.svg",
+    "path": "vendor/nieobie/svg/no-padding/1-game/heart.svg",
+    "sha": "ee94ac7380bcf70dc7d997c67e81cba71419ce33",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/1-game/hearts.svg",
+    "path": "vendor/nieobie/svg/no-padding/1-game/hearts.svg",
+    "sha": "bcc1a8441e4fd309c125902a663f847d17d58ac6",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/12-misc/five-pointed-star.svg",
+    "path": "vendor/nieobie/svg/no-padding/12-misc/five-pointed-star.svg",
+    "sha": "381577d8849be12a776b1af62ffa7136a9515e26",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/12-misc/four-pointed-star.svg",
+    "path": "vendor/nieobie/svg/no-padding/12-misc/four-pointed-star.svg",
+    "sha": "922ff090c62e0fbe6c141379e0819da9f287d1c5",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/2-items/chest.svg",
+    "path": "vendor/nieobie/svg/no-padding/2-items/chest.svg",
+    "sha": "bbe2470909a5f755a3bf0d000ab86b3288a9fe14",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/2-items/coin.svg",
+    "path": "vendor/nieobie/svg/no-padding/2-items/coin.svg",
+    "sha": "05740d2a7cfed1d580afb86e286542c039d9e18c",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/2-items/star-coin.svg",
+    "path": "vendor/nieobie/svg/no-padding/2-items/star-coin.svg",
+    "sha": "b07b30904efe11b9a49356c13fc8a42f3975daf7",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/3-gear/bow.svg",
+    "path": "vendor/nieobie/svg/no-padding/3-gear/bow.svg",
+    "sha": "669a587cd19099c4dc3906ca675ef0e54f20a54f",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/3-gear/broadsword.svg",
+    "path": "vendor/nieobie/svg/no-padding/3-gear/broadsword.svg",
+    "sha": "799d7db7261ca5ac7648a55f83a351e27f5a3cfb",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/3-gear/crown.svg",
+    "path": "vendor/nieobie/svg/no-padding/3-gear/crown.svg",
+    "sha": "4b45a38b124123e46912c0dcbc15129c48ed2a72",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/3-gear/dagger.svg",
+    "path": "vendor/nieobie/svg/no-padding/3-gear/dagger.svg",
+    "sha": "ca6a55cdc0cd6b7754bc5528fb5c94ec413ec8d8",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/3-gear/shield-02.svg",
+    "path": "vendor/nieobie/svg/no-padding/3-gear/shield-02.svg",
+    "sha": "7036674b8d0fca9da0034ca731bba248a1eb7cae",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "Nieobie/game-icon-pack",
+    "upstream": "svg/no-padding/3-gear/shield.svg",
+    "path": "vendor/nieobie/svg/no-padding/3-gear/shield.svg",
+    "sha": "58733273a3ccc0467754a8850133d6da9c9050ea",
+    "ref": "b1a5fec8b68c99e7b46484db707610ab2414ad4c"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "LICENSE",
+    "path": "vendor/pixelfx/LICENSE",
+    "sha": "74eff5d22b4195a2b1690d1c769fd5f2537e7cf6",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "NOTICE.md",
+    "path": "vendor/pixelfx/NOTICE.md",
+    "sha": "bd049df57f92b448b6b106e0fc01fc71cbdb8dd2",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/act.js",
+    "path": "vendor/pixelfx/src/core/act.js",
+    "sha": "731e56c89512650bb56dcc9318e495a2b14dd85e",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/actor.js",
+    "path": "vendor/pixelfx/src/core/actor.js",
+    "sha": "d6824aceada5fd8f696df4312f0ec4486f82b06b",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/chain.js",
+    "path": "vendor/pixelfx/src/core/chain.js",
+    "sha": "c816e89170277c16d2820548c2b31ace6f797e0d",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/color.js",
+    "path": "vendor/pixelfx/src/core/color.js",
+    "sha": "60cdedd3352b3a682ef0391f4b3957918b5756d3",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/font.js",
+    "path": "vendor/pixelfx/src/core/font.js",
+    "sha": "1aa816b802fff7beb490548eeb792049ec824da0",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/fx.js",
+    "path": "vendor/pixelfx/src/core/fx.js",
+    "sha": "1acacba6e8cf7c7ded76c5cfc8b02c128f8f1fc7",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/index.js",
+    "path": "vendor/pixelfx/src/core/index.js",
+    "sha": "14b3144cb33068271221f1766994b627660d5d93",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/math.js",
+    "path": "vendor/pixelfx/src/core/math.js",
+    "sha": "90356680e4696072b6fc8faedcc9ac15ef42ae9d",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/painter.js",
+    "path": "vendor/pixelfx/src/core/painter.js",
+    "sha": "4f397dbf558e29ad04fcba9e45488b4ee588bb39",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/particles.js",
+    "path": "vendor/pixelfx/src/core/particles.js",
+    "sha": "345c67fbea7cfa5f03e1591bb428a18abdd0263b",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/poses.js",
+    "path": "vendor/pixelfx/src/core/poses.js",
+    "sha": "c6a9daa3b945405b53d7d49ff072bb0a8499f1e8",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/rig.js",
+    "path": "vendor/pixelfx/src/core/rig.js",
+    "sha": "525b7145624f53722fde335503cdf271d3958ca5",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/scene.js",
+    "path": "vendor/pixelfx/src/core/scene.js",
+    "sha": "04b61a341eaf062c46ad5dfe028428ec909db33f",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/shapes.js",
+    "path": "vendor/pixelfx/src/core/shapes.js",
+    "sha": "a59200b40f137b5852b1f8917dc6c7209f6ffe45",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/core/sim.js",
+    "path": "vendor/pixelfx/src/core/sim.js",
+    "sha": "68f1a7097a6cf263b03d61a5144cfdb3938e4850",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/arcane/_lib.js",
+    "path": "vendor/pixelfx/src/fx/arcane/_lib.js",
+    "sha": "ce40f1a53c5ae66184faf4a38ea3409f8d455541",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/arcane/rune-circle.js",
+    "path": "vendor/pixelfx/src/fx/arcane/rune-circle.js",
+    "sha": "6520ffdb3ed1da3cd00a1e69677b18da3d815c05",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/explosions/_lib.js",
+    "path": "vendor/pixelfx/src/fx/explosions/_lib.js",
+    "sha": "5fef53c22ad77b63afd0cfe30da073b820670484",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/explosions/plasma-explosion.js",
+    "path": "vendor/pixelfx/src/fx/explosions/plasma-explosion.js",
+    "sha": "5ab1c800b2a6785f63d41e6e5a1c8bb7d075dfef",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/fire/_lib.js",
+    "path": "vendor/pixelfx/src/fx/fire/_lib.js",
+    "sha": "f39107f588c1e887b29e7e7c798bb53b89626531",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/fire/fireball.js",
+    "path": "vendor/pixelfx/src/fx/fire/fireball.js",
+    "sha": "cacac879984d9ffb8a8ed34d0770744eb0f57fb6",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/holy/_lib.js",
+    "path": "vendor/pixelfx/src/fx/holy/_lib.js",
+    "sha": "fbf39afb15e8ca554c0ea472cf92bbb476b33cee",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/holy/heal.js",
+    "path": "vendor/pixelfx/src/fx/holy/heal.js",
+    "sha": "b6640aeffdc0d855bb6afe9ac2724f67646e3349",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/lightning/_lib.js",
+    "path": "vendor/pixelfx/src/fx/lightning/_lib.js",
+    "sha": "0d41c83b5f154235588d80143f2d4fd7537c4886",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/lightning/lightning-strike.js",
+    "path": "vendor/pixelfx/src/fx/lightning/lightning-strike.js",
+    "sha": "252bdc884409f10453f6b2c4a7d39459300a3086",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "patch-gg/pixelfx",
+    "upstream": "src/fx/melee/sword-slash.js",
+    "path": "vendor/pixelfx/src/fx/melee/sword-slash.js",
+    "sha": "8e9258f474a2461b85a2992d4d58c354f27054da",
+    "ref": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "repo": "drawcall/Proton",
+    "upstream": "LICENSE",
+    "path": "vendor/proton/LICENSE",
+    "sha": "80581130edcb0ae3a6a5c24602d25f45f5625704",
+    "ref": "b4fdef5e5416d70a788978bec0fb4a1be26514b4"
+  },
+  {
+    "repo": "drawcall/Proton",
+    "upstream": "build/proton.min.js",
+    "path": "vendor/proton/proton.min.js",
+    "sha": "1664c3b7e4565395216b5a13d0ddb3e73156b20d",
+    "ref": "b4fdef5e5416d70a788978bec0fb4a1be26514b4"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "LICENSE.txt",
+    "path": "vendor/sparklin/LICENSE.txt",
+    "sha": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "medieval-fantasy/hud/empty-heart.png",
+    "path": "vendor/sparklin/medieval-fantasy/hud/empty-heart.png",
+    "sha": "914df461815832e19570deddff01c0ed7cd14831",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "medieval-fantasy/hud/full-heart.png",
+    "path": "vendor/sparklin/medieval-fantasy/hud/full-heart.png",
+    "sha": "9c130a3e99037b652dff11f060fc5ba340a1e4e9",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "medieval-fantasy/hud/life-box-empty.png",
+    "path": "vendor/sparklin/medieval-fantasy/hud/life-box-empty.png",
+    "sha": "134e40b00245828f35ce3975520066dae7d22b7e",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "medieval-fantasy/hud/life-box.png",
+    "path": "vendor/sparklin/medieval-fantasy/hud/life-box.png",
+    "sha": "43b4506976efd42017372176bd6c7c8597cfb529",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "medieval-fantasy/hud/little-box.png",
+    "path": "vendor/sparklin/medieval-fantasy/hud/little-box.png",
+    "sha": "5e12a4c2a5c3b24c99bb9d3f104c45da889cb4ee",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "medieval-fantasy/hud/medium-box.png",
+    "path": "vendor/sparklin/medieval-fantasy/hud/medium-box.png",
+    "sha": "a0922bfd50d8e4db3bc4e60acacce91249247e57",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "ninja-adventure/hud/arrow.png",
+    "path": "vendor/sparklin/ninja-adventure/hud/arrow.png",
+    "sha": "8a9639a02b044668fbf80bb60e6f07d405cc2633",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "ninja-adventure/hud/dialogue-bubble.png",
+    "path": "vendor/sparklin/ninja-adventure/hud/dialogue-bubble.png",
+    "sha": "fc7fac70a457b8a3ed6915b5b99b1094c1da3253",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "ninja-adventure/hud/faceset-box.png",
+    "path": "vendor/sparklin/ninja-adventure/hud/faceset-box.png",
+    "sha": "cb967283675e41d7760fd3a4b96681b62ef335ab",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "ninja-adventure/hud/heart.png",
+    "path": "vendor/sparklin/ninja-adventure/hud/heart.png",
+    "sha": "6583090274058805a9f75d86fae93d1dfcdd007a",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "ninja-adventure/hud/no-button.png",
+    "path": "vendor/sparklin/ninja-adventure/hud/no-button.png",
+    "sha": "227cfb35f176b8b50e732e08159fc96364f4b308",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "ninja-adventure/hud/yes-button.png",
+    "path": "vendor/sparklin/ninja-adventure/hud/yes-button.png",
+    "sha": "b34f93e1f2f3db01cf2bc8b6f6bac7a71fa21fa0",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/bar-end.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/bar-end.png",
+    "sha": "f31c32c22a2c7dd143de7ce5466aee84ffc0c3d5",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/bar-middle.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/bar-middle.png",
+    "sha": "7dea5b7a3db1d93515c295545891325e5b1e7e14",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/bar-start.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/bar-start.png",
+    "sha": "0b72d5389a6a491b55958a045cd573d623093ae1",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/inventory-case.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/inventory-case.png",
+    "sha": "9e62cddb4ce4efa52fa08a17353d8f7b0cb33cba",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/inventory-left.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/inventory-left.png",
+    "sha": "e935e982d6c84e98591934d1828f0dca3cc00d2d",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/inventory-middle.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/inventory-middle.png",
+    "sha": "8fb468ad8c585e842e30e957f2ac981d247d03c3",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "prehistoric-platformer/hud/inventory-right.png",
+    "path": "vendor/sparklin/prehistoric-platformer/hud/inventory-right.png",
+    "sha": "be8b7dd7cfa689729cc2ba0d88f6e736dc908b61",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "README.md",
+    "path": "vendor/sparklin/README.md",
+    "sha": "c0fdef9ee719eee967381a1e7e964f09fcabff6b",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "rpg-battle-system/HUD/arrow-down.png",
+    "path": "vendor/sparklin/rpg-battle-system/HUD/arrow-down.png",
+    "sha": "9eabbbc6d9ff14460df5cbf8cb0217949e62907f",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "rpg-battle-system/HUD/arrow-left.png",
+    "path": "vendor/sparklin/rpg-battle-system/HUD/arrow-left.png",
+    "sha": "7ccb247fe11126111589af56b6cdc4a765ceba74",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "rpg-battle-system/HUD/arrow-right.png",
+    "path": "vendor/sparklin/rpg-battle-system/HUD/arrow-right.png",
+    "sha": "97cb6280abd7a4ebea03432fef3d0ccf820d1f91",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  },
+  {
+    "repo": "sparklinlabs/superpowers-asset-packs",
+    "upstream": "rpg-battle-system/HUD/arrow-up.png",
+    "path": "vendor/sparklin/rpg-battle-system/HUD/arrow-up.png",
+    "sha": "936821ab4caa6ef811d6f02f32b94741a42a667b",
+    "ref": "e8674a03ab4456802f71f848c4df79eccca23f7a"
+  }
+]
