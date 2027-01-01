@@ -1,0 +1,1921 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "verified_on": "2026-12-31",
+  "resources": [
+    {
+      "id": "proton",
+      "name": "Proton 7.1.5",
+      "category": "vfx",
+      "styles": [
+        "cinematic",
+        "fantasy",
+        "sci-fi"
+      ],
+      "tags": [
+        "particles",
+        "particle",
+        "粒子",
+        "特效"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/drawcall/Proton",
+      "revision": "b4fdef5e5416d70a788978bec0fb4a1be26514b4",
+      "stars": 2611,
+      "checked": "2026-12-31",
+      "reason": "Pinned browser build, offline particle engine.",
+      "paths": [
+        "vendor/proton/LICENSE",
+        "vendor/proton/proton.min.js"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "pixelfx",
+      "name": "PixelFX — selected upstream effects",
+      "category": "vfx",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "pixel",
+        "像素",
+        "像素風",
+        "特效",
+        "slash",
+        "lightning",
+        "fire",
+        "heal",
+        "rune",
+        "explosion",
+        "魔法",
+        "劍氣",
+        "爆炸",
+        "雷擊",
+        "回復"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/patch-gg/pixelfx",
+      "revision": "5294518ce7c72e48b6100a744596e0acf57f2826",
+      "stars": 14604,
+      "checked": "2026-12-31",
+      "reason": "Six actual effect modules and exact dependency closure, no proprietary font.",
+      "paths": [
+        "vendor/pixelfx/DEPENDENCY-LICENSES.txt",
+        "vendor/pixelfx/LICENSE",
+        "vendor/pixelfx/NOTICE.md",
+        "vendor/pixelfx/src/core/act.js",
+        "vendor/pixelfx/src/core/actor.js",
+        "vendor/pixelfx/src/core/chain.js",
+        "vendor/pixelfx/src/core/color.js",
+        "vendor/pixelfx/src/core/font.js",
+        "vendor/pixelfx/src/core/fx.js",
+        "vendor/pixelfx/src/core/index.js",
+        "vendor/pixelfx/src/core/math.js",
+        "vendor/pixelfx/src/core/painter.js",
+        "vendor/pixelfx/src/core/particles.js",
+        "vendor/pixelfx/src/core/poses.js",
+        "vendor/pixelfx/src/core/rig.js",
+        "vendor/pixelfx/src/core/scene.js",
+        "vendor/pixelfx/src/core/shapes.js",
+        "vendor/pixelfx/src/core/sim.js",
+        "vendor/pixelfx/src/fx/arcane/_lib.js",
+        "vendor/pixelfx/src/fx/arcane/rune-circle.js",
+        "vendor/pixelfx/src/fx/explosions/_lib.js",
+        "vendor/pixelfx/src/fx/explosions/plasma-explosion.js",
+        "vendor/pixelfx/src/fx/fire/_lib.js",
+        "vendor/pixelfx/src/fx/fire/fireball.js",
+        "vendor/pixelfx/src/fx/holy/_lib.js",
+        "vendor/pixelfx/src/fx/holy/heal.js",
+        "vendor/pixelfx/src/fx/lightning/_lib.js",
+        "vendor/pixelfx/src/fx/lightning/lightning-strike.js",
+        "vendor/pixelfx/src/fx/melee/sword-slash.js"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "cinematic-vfx",
+      "name": "DeepGame Cinematic Combat FX",
+      "category": "vfx",
+      "styles": [
+        "cinematic",
+        "fantasy",
+        "sci-fi"
+      ],
+      "tags": [
+        "combat",
+        "戰鬥",
+        "特效",
+        "劍氣",
+        "華麗",
+        "非像素",
+        "雷擊",
+        "爆炸",
+        "法陣",
+        "回復",
+        "火焰",
+        "slash",
+        "lightning",
+        "fire",
+        "heal",
+        "rune",
+        "explosion"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/shinkureru/DeepGame-Resources",
+      "revision": "repository-tree",
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Six high-resolution effects layered with Proton.",
+      "paths": [
+        "packs/vfx/cinematic.js"
+      ],
+      "dependencies": [
+        "proton"
+      ]
+    },
+    {
+      "id": "pixel-vfx",
+      "name": "DeepGame PixelFX adapter",
+      "category": "vfx",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "combat",
+        "戰鬥",
+        "像素",
+        "像素風",
+        "特效",
+        "劍氣",
+        "雷擊",
+        "法陣",
+        "爆炸",
+        "回復",
+        "pixel",
+        "slash",
+        "fire",
+        "heal",
+        "rune"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/shinkureru/DeepGame-Resources",
+      "revision": "repository-tree",
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Small reusable RGBA adapter.",
+      "paths": [
+        "packs/vfx/pixel.js"
+      ],
+      "dependencies": [
+        "pixelfx"
+      ]
+    },
+    {
+      "id": "pixel-atlas-export",
+      "name": "PixelFX transparent PNG atlas export",
+      "category": "vfx",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "sprite atlas",
+        "atlas",
+        "圖集",
+        "序列幀",
+        "spritesheet",
+        "透明PNG",
+        "像素",
+        "pixel"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/shinkureru/DeepGame-Resources",
+      "revision": "repository-tree",
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Real 23-frame slash PNG + JSON and offline generator for all six effects. Other-engine import not tested.",
+      "paths": [
+        "packs/atlases/README.md",
+        "packs/atlases/slash.json",
+        "packs/atlases/slash.png",
+        "tools/bake-atlases.mjs"
+      ],
+      "dependencies": [
+        "pixel-vfx"
+      ]
+    },
+    {
+      "id": "game-icons-lorc",
+      "name": "Game-icons — Lorc selected icons",
+      "category": "ui",
+      "styles": [
+        "fantasy",
+        "sci-fi",
+        "pixel",
+        "minimal"
+      ],
+      "tags": [
+        "icons",
+        "icon",
+        "圖示",
+        "圖標",
+        "背包",
+        "UI",
+        "裝備",
+        "道具"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas",
+        "godot",
+        "unity",
+        "phaser",
+        "pixi",
+        "three"
+      ],
+      "status": "ready",
+      "license": "CC-BY-3.0",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/game-icons/icons",
+      "revision": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+      "stars": 1386,
+      "checked": "2026-12-31",
+      "reason": "11 unmodified Lorc SVG assets; mandatory visible attribution.",
+      "paths": [
+        "vendor/game-icons/ATTRIBUTION.md",
+        "vendor/game-icons/README.md",
+        "vendor/game-icons/license.txt",
+        "vendor/game-icons/lorc/broadsword.svg",
+        "vendor/game-icons/lorc/checked-shield.svg",
+        "vendor/game-icons/lorc/crossed-swords.svg",
+        "vendor/game-icons/lorc/crystal-shine.svg",
+        "vendor/game-icons/lorc/fireball.svg",
+        "vendor/game-icons/lorc/gem-pendant.svg",
+        "vendor/game-icons/lorc/heart-bottle.svg",
+        "vendor/game-icons/lorc/lightning-branches.svg",
+        "vendor/game-icons/lorc/magic-swirl.svg",
+        "vendor/game-icons/lorc/sword-wound.svg",
+        "vendor/game-icons/lorc/wingfoot.svg"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "rounded-icons",
+      "name": "Nieobie Rounded Game Icons",
+      "category": "ui",
+      "styles": [
+        "minimal",
+        "sci-fi",
+        "fantasy"
+      ],
+      "tags": [
+        "圖示",
+        "圖標",
+        "UI",
+        "icon",
+        "icons",
+        "道具",
+        "裝備",
+        "介面"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "ready",
+      "license": "CC0-1.0",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/Nieobie/game-icon-pack",
+      "revision": "b1a5fec8b68c99e7b46484db707610ab2414ad4c",
+      "stars": 751,
+      "checked": "2026-12-31",
+      "reason": "14 selected rounded SVGs from the author’s CC0 asset pack.",
+      "paths": [
+        "vendor/nieobie/LICENSE",
+        "vendor/nieobie/README.md",
+        "vendor/nieobie/svg/no-padding/1-game/heart-break.svg",
+        "vendor/nieobie/svg/no-padding/1-game/heart.svg",
+        "vendor/nieobie/svg/no-padding/1-game/hearts.svg",
+        "vendor/nieobie/svg/no-padding/12-misc/five-pointed-star.svg",
+        "vendor/nieobie/svg/no-padding/12-misc/four-pointed-star.svg",
+        "vendor/nieobie/svg/no-padding/2-items/chest.svg",
+        "vendor/nieobie/svg/no-padding/2-items/coin.svg",
+        "vendor/nieobie/svg/no-padding/2-items/star-coin.svg",
+        "vendor/nieobie/svg/no-padding/3-gear/bow.svg",
+        "vendor/nieobie/svg/no-padding/3-gear/broadsword.svg",
+        "vendor/nieobie/svg/no-padding/3-gear/crown.svg",
+        "vendor/nieobie/svg/no-padding/3-gear/dagger.svg",
+        "vendor/nieobie/svg/no-padding/3-gear/shield-02.svg",
+        "vendor/nieobie/svg/no-padding/3-gear/shield.svg"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "pixel-hud",
+      "name": "Sparklin Labs Pixel HUD",
+      "category": "ui",
+      "styles": [
+        "pixel",
+        "fantasy"
+      ],
+      "tags": [
+        "UI",
+        "像素",
+        "介面",
+        "HUD",
+        "背包",
+        "血條",
+        "生命條",
+        "對話框",
+        "道具",
+        "pixel"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "ready",
+      "license": "CC0-1.0",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/sparklinlabs/superpowers-asset-packs",
+      "revision": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+      "stars": 1339,
+      "checked": "2026-12-31",
+      "reason": "23 actual PNG HUD elements from Pixel-boy’s CC0 asset packs. No music, characters or game levels included.",
+      "paths": [
+        "vendor/sparklin/LICENSE.txt",
+        "vendor/sparklin/README.md",
+        "vendor/sparklin/medieval-fantasy/hud/empty-heart.png",
+        "vendor/sparklin/medieval-fantasy/hud/full-heart.png",
+        "vendor/sparklin/medieval-fantasy/hud/life-box-empty.png",
+        "vendor/sparklin/medieval-fantasy/hud/life-box.png",
+        "vendor/sparklin/medieval-fantasy/hud/little-box.png",
+        "vendor/sparklin/medieval-fantasy/hud/medium-box.png",
+        "vendor/sparklin/ninja-adventure/hud/arrow.png",
+        "vendor/sparklin/ninja-adventure/hud/dialogue-bubble.png",
+        "vendor/sparklin/ninja-adventure/hud/faceset-box.png",
+        "vendor/sparklin/ninja-adventure/hud/heart.png",
+        "vendor/sparklin/ninja-adventure/hud/no-button.png",
+        "vendor/sparklin/ninja-adventure/hud/yes-button.png",
+        "vendor/sparklin/prehistoric-platformer/hud/bar-end.png",
+        "vendor/sparklin/prehistoric-platformer/hud/bar-middle.png",
+        "vendor/sparklin/prehistoric-platformer/hud/bar-start.png",
+        "vendor/sparklin/prehistoric-platformer/hud/inventory-case.png",
+        "vendor/sparklin/prehistoric-platformer/hud/inventory-left.png",
+        "vendor/sparklin/prehistoric-platformer/hud/inventory-middle.png",
+        "vendor/sparklin/prehistoric-platformer/hud/inventory-right.png",
+        "vendor/sparklin/rpg-battle-system/HUD/arrow-down.png",
+        "vendor/sparklin/rpg-battle-system/HUD/arrow-left.png",
+        "vendor/sparklin/rpg-battle-system/HUD/arrow-right.png",
+        "vendor/sparklin/rpg-battle-system/HUD/arrow-up.png"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "ui-themes",
+      "name": "DeepGame UI themes",
+      "category": "ui",
+      "styles": [
+        "fantasy",
+        "sci-fi",
+        "pixel"
+      ],
+      "tags": [
+        "ui",
+        "介面",
+        "美術",
+        "HUD",
+        "背包",
+        "生命條",
+        "血條",
+        "道具",
+        "商店",
+        "裝備",
+        "狀態",
+        "主題",
+        "inventory",
+        "health",
+        "theme"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/shinkureru/DeepGame-Resources",
+      "revision": "repository-tree",
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Ember, Astral, Pixel scoped CSS, demonstrated HUD and inventory.",
+      "paths": [
+        "packs/ui/themes.css"
+      ],
+      "dependencies": [
+        "game-icons-lorc"
+      ]
+    },
+    {
+      "id": "howler",
+      "name": "Howler 2.2.4 core",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "audio",
+        "音訊",
+        "音樂",
+        "背景音",
+        "音效",
+        "BGM",
+        "mixer",
+        "混音",
+        "iPhone",
+        "Safari",
+        "卡",
+        "效能"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/goldfire/howler.js",
+      "revision": "1d3053576a860e9854645493ad6c4a72c6cc6e45",
+      "stars": 25531,
+      "checked": "2026-12-31",
+      "reason": "Pinned browser playback library, no global unload.",
+      "paths": [
+        "vendor/howler/LICENSE.md",
+        "vendor/howler/howler.core.min.js"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "jsfxr",
+      "name": "jsfxr + RIFFWAVE",
+      "category": "audio",
+      "styles": [
+        "any",
+        "pixel"
+      ],
+      "tags": [
+        "sfx",
+        "音效",
+        "sound",
+        "聲音",
+        "爆炸",
+        "劍氣",
+        "音訊"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "Unlicense; RIFFWAVE Public Domain",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/chr15m/jsfxr",
+      "revision": "b7b6aa27d62f8f356db267276bf54b451555c49d",
+      "stars": 593,
+      "checked": "2026-12-31",
+      "reason": "Procedural non-musical sound effects; no prerecorded music.",
+      "paths": [
+        "vendor/jsfxr/UNLICENSE",
+        "vendor/jsfxr/riffwave.js",
+        "vendor/jsfxr/sfxr.js"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "game-mixer",
+      "name": "DeepGame game audio mixer",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "audio",
+        "音訊",
+        "音樂",
+        "背景音",
+        "音效",
+        "BGM",
+        "mixer",
+        "混音",
+        "動態",
+        "iPhone",
+        "手機",
+        "Safari",
+        "卡",
+        "戰鬥",
+        "效能"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "ready",
+      "license": "MIT",
+      "commercial": "yes-with-license",
+      "redistribution": "include-notices",
+      "source": "https://github.com/shinkureru/DeepGame-Resources",
+      "revision": "repository-tree",
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Scene crossfade, bounded SFX, local user loops, owner-only cleanup.",
+      "paths": [
+        "packs/audio/mixer.js"
+      ],
+      "dependencies": [
+        "howler",
+        "jsfxr"
+      ]
+    },
+    {
+      "id": "openvfx",
+      "name": "open-era/OpenVFX",
+      "category": "vfx",
+      "styles": [
+        "cinematic",
+        "fantasy",
+        "sci-fi"
+      ],
+      "tags": [
+        "特效",
+        "2d",
+        "3d",
+        "shader",
+        "vfx",
+        "華麗",
+        "魔法"
+      ],
+      "engines": [
+        "web",
+        "canvas",
+        "phaser",
+        "pixi",
+        "three"
+      ],
+      "status": "reference",
+      "license": "Zlib",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/open-era/OpenVFX",
+      "revision": "a6a6db3ef80d02131abac3bd280ff78f017f58d3",
+      "stars": 17,
+      "checked": "2026-12-31",
+      "reason": "17 GitHub stars at check; generated web exports are not included here; evaluate pinned source/build and runtime before reuse.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "effekseer",
+      "name": "effekseer/Effekseer",
+      "category": "vfx",
+      "styles": [
+        "cinematic",
+        "fantasy",
+        "sci-fi"
+      ],
+      "tags": [
+        "particles",
+        "特效",
+        "粒子",
+        "3d",
+        "魔法"
+      ],
+      "engines": [
+        "unity",
+        "godot",
+        "native",
+        "web"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/effekseer/Effekseer",
+      "revision": "b5700082b49bc5f919610880dafddc90211a9a4e",
+      "stars": 3021,
+      "checked": "2026-12-31",
+      "reason": "Mature effect editor and runtime. Validate separate target integrations and sample licenses.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "effekseer-web",
+      "name": "effekseer/EffekseerForWeb",
+      "category": "vfx",
+      "styles": [
+        "cinematic",
+        "fantasy",
+        "sci-fi"
+      ],
+      "tags": [
+        "webgl",
+        "特效",
+        "粒子",
+        "3d"
+      ],
+      "engines": [
+        "web",
+        "three"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/effekseer/EffekseerForWeb",
+      "revision": "a6a0758cfb4e273a14a1c8c1860a017be6d949a9",
+      "stars": 4,
+      "checked": "2026-12-31",
+      "reason": "Web adapter only; compatibility not tested.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "pixijs",
+      "name": "pixijs/pixijs",
+      "category": "engine",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "2d",
+        "webgl",
+        "render",
+        "渲染",
+        "引擎"
+      ],
+      "engines": [
+        "web",
+        "pixi"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/pixijs/pixijs",
+      "revision": "faa85b9db4656c4cfcca7ad21a2d0049b18ff85b",
+      "stars": 49403,
+      "checked": "2026-12-31",
+      "reason": "Engine choice stays with DeepGame Skills; no automatic adoption.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "pixi-filters",
+      "name": "pixijs/filters",
+      "category": "vfx",
+      "styles": [
+        "cinematic",
+        "sci-fi"
+      ],
+      "tags": [
+        "shader",
+        "glow",
+        "濾鏡",
+        "發光",
+        "模糊"
+      ],
+      "engines": [
+        "pixi"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/pixijs/filters",
+      "revision": "bbad64db7384b166315612aa7babdf27afc891b0",
+      "stars": 1180,
+      "checked": "2026-12-31",
+      "reason": "Check Pixi major-version compatibility before installing.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "phaser",
+      "name": "phaserjs/phaser",
+      "category": "engine",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "2d",
+        "canvas",
+        "webgl",
+        "引擎"
+      ],
+      "engines": [
+        "web",
+        "phaser"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/phaserjs/phaser",
+      "revision": "f23171b8caf432b53c2600fe4bfdb40a608ea08e",
+      "stars": 41241,
+      "checked": "2026-12-31",
+      "reason": "Existing engine; not bundled.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "howler-upstream",
+      "name": "goldfire/howler.js",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "音訊",
+        "audio",
+        "audio sprite"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/goldfire/howler.js",
+      "revision": "1d3053576a860e9854645493ad6c4a72c6cc6e45",
+      "stars": 25531,
+      "checked": "2026-12-31",
+      "reason": "Upstream reference for additional plugins beyond the bundled core.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "tone",
+      "name": "Tonejs/Tone.js",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "audio",
+        "音訊",
+        "sequencer",
+        "interactive",
+        "聲音",
+        "合成"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/Tonejs/Tone.js",
+      "revision": "1c08fdaf778c36cdacca45cbabd145a36750bc72",
+      "stars": 15217,
+      "checked": "2026-12-31",
+      "reason": "Alternative interactive audio tool. No music content pulled or generated.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "pixi-sound",
+      "name": "pixijs/sound",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "audio",
+        "音訊",
+        "音效",
+        "sound"
+      ],
+      "engines": [
+        "pixi"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/pixijs/sound",
+      "revision": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "stars": 484,
+      "checked": "2026-12-31",
+      "reason": "Alternative audio owner; do not run in parallel with Howler without explicit plan.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "sprite-forge",
+      "name": "0x0funky/agent-sprite-forge",
+      "category": "art",
+      "styles": [
+        "fantasy",
+        "pixel",
+        "cinematic"
+      ],
+      "tags": [
+        "角色",
+        "動畫",
+        "sprite",
+        "spritesheet",
+        "骨架",
+        "美術"
+      ],
+      "engines": [
+        "web",
+        "canvas",
+        "phaser",
+        "pixi",
+        "unity",
+        "godot"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/0x0funky/agent-sprite-forge",
+      "revision": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
+      "stars": 14508,
+      "checked": "2026-12-31",
+      "reason": "Already evaluated in separate Skills Demo PR #4; image generation optional, not triggered.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "libresprite",
+      "name": "LibreSprite/LibreSprite",
+      "category": "art",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "像素",
+        "spritesheet",
+        "動畫",
+        "sprite"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "GPL-2.0",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/LibreSprite/LibreSprite",
+      "revision": "a5a7ca86279fdeb45dd6aa1c71bdc56d8491abf0",
+      "stars": 9129,
+      "checked": "2026-12-31",
+      "reason": "GPL-2.0 editor only; do not vendor its code into this MIT resource pack.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "aseprite",
+      "name": "aseprite/aseprite",
+      "category": "art",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "像素",
+        "動畫",
+        "sprite"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "custom; source-available",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/aseprite/aseprite",
+      "revision": "7a2e5d1f9af0169a8ba1eb0fdd831247c7fb6487",
+      "stars": 41911,
+      "checked": "2026-12-31",
+      "reason": "Source-available editor under custom terms; not an open-source asset source; no bundled code.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "tiled",
+      "name": "mapeditor/tiled",
+      "category": "art",
+      "styles": [
+        "pixel",
+        "fantasy"
+      ],
+      "tags": [
+        "地圖",
+        "tile",
+        "tileset",
+        "關卡"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "mixed",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/mapeditor/tiled",
+      "revision": "16425af0e532cfdc64b067a6e05ffbcbe035cd45",
+      "stars": 13220,
+      "checked": "2026-12-31",
+      "reason": "Editor with mixed licensing; generated data and assets require independent review.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "motion",
+      "name": "motiondivision/motion",
+      "category": "ui",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "UI",
+        "動畫",
+        "transition",
+        "過場"
+      ],
+      "engines": [
+        "react",
+        "web"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/motiondivision/motion",
+      "revision": "4a149e2eb8cefef2336191655e98ad809673872d",
+      "stars": 37887,
+      "checked": "2026-12-31",
+      "reason": "Optional React UI animation tool.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "animejs",
+      "name": "juliangarnier/anime",
+      "category": "ui",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "UI",
+        "動畫",
+        "transition",
+        "過場"
+      ],
+      "engines": [
+        "web",
+        "react"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/juliangarnier/anime",
+      "revision": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+      "stars": 76758,
+      "checked": "2026-12-31",
+      "reason": "Optional timeline; avoid duplicate animation ownership.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "tsparticles",
+      "name": "tsparticles/tsparticles",
+      "category": "vfx",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "particles",
+        "粒子",
+        "背景",
+        "特效"
+      ],
+      "engines": [
+        "web",
+        "react"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/tsparticles/tsparticles",
+      "revision": "814efd3b661df2e0594168430926331ff753a0e6",
+      "stars": 9208,
+      "checked": "2026-12-31",
+      "reason": "Good ambient and decorative particles; combat benchmark not run.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "confetti",
+      "name": "catdad/canvas-confetti",
+      "category": "vfx",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "confetti",
+        "煙火",
+        "獎勵",
+        "慶祝",
+        "粒子"
+      ],
+      "engines": [
+        "web",
+        "react",
+        "canvas"
+      ],
+      "status": "reference",
+      "license": "ISC",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/catdad/canvas-confetti",
+      "revision": "20eebad51dde793070c373d594099a7ed8d96e22",
+      "stars": 12892,
+      "checked": "2026-12-31",
+      "reason": "Useful rewards / confetti; not a combat VFX engine.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "fluent-icons",
+      "name": "microsoft/fluentui-system-icons",
+      "category": "ui",
+      "styles": [
+        "minimal"
+      ],
+      "tags": [
+        "icons",
+        "圖示",
+        "UI",
+        "介面"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/microsoft/fluentui-system-icons",
+      "revision": "acc9fdaa5aa29883ff9acf9b5c944c18d2eb7331",
+      "stars": 11092,
+      "checked": "2026-12-31",
+      "reason": "Generic application UI icons; avoid using branded marks.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "kenney-city",
+      "name": "KenneyNL/Starter-Kit-City-Builder",
+      "category": "art",
+      "styles": [
+        "minimal",
+        "pixel"
+      ],
+      "tags": [
+        "city",
+        "城市",
+        "建築",
+        "地圖"
+      ],
+      "engines": [
+        "godot"
+      ],
+      "status": "reference",
+      "license": "MIT",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+      "revision": "4535092b740b378b700efd9df9e27a631815b84a",
+      "stars": 1561,
+      "checked": "2026-12-31",
+      "reason": "Godot starter kit; code and individual asset rights must be verified separately.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "itch-cc0-ui",
+      "name": "itch.io CC0 UI — top rated",
+      "category": "ui",
+      "styles": [
+        "fantasy",
+        "pixel",
+        "sci-fi"
+      ],
+      "tags": [
+        "介面",
+        "UI",
+        "圖示",
+        "hud",
+        "素材",
+        "免費"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "per listing; CC0 filter only",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://itch.io/game-assets/top-rated/assets-cc0/free/tag-user-interface",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "116 listings at research; individual creator page and package license must be checked. No harvesting.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "itch-cc0-vector",
+      "name": "itch.io CC0 Vector — top rated",
+      "category": "art",
+      "styles": [
+        "minimal",
+        "cinematic"
+      ],
+      "tags": [
+        "vector",
+        "向量",
+        "角色",
+        "美術"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "per listing; CC0 filter only",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://itch.io/game-assets/top-rated/assets-cc0/free/tag-vector",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Discover individual modular art, verify its own zip before import.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "hf-atlas",
+      "name": "Angais Pixel Art Atlas 1.4M",
+      "category": "art",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "sprite",
+        "像素",
+        "資料集",
+        "dataset",
+        "角色"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "CC0-1.0 on rights held; model/third-party caveats",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Synthetic 16×16 sprites; dataset-level dedication is not an asset-level provenance guarantee. No bulk download.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "hf-oga",
+      "name": "OpenGameArt CC-BY dataset",
+      "category": "art",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "素材",
+        "dataset",
+        "資料集",
+        "sprite",
+        "圖示",
+        "音效"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "CC-BY-4.0 claimed; per-item attribution",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://huggingface.co/datasets/openlyne/OpenGameArt-CC-BY-4.0",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "43.8 GB mixed art/audio; discovery only. Never pull music, check original author records per asset.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "hf-index",
+      "name": "TMHS Free Game Dev Assets index",
+      "category": "art",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "素材",
+        "免費",
+        "dataset",
+        "資料集",
+        "資源"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "mixed index; each asset separately",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://huggingface.co/datasets/TMHS/free-game-dev-assets",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Metadata index with license and commercial fields; confirm original pack.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "hf-itch",
+      "name": "Itch free 2D assets harvest",
+      "category": "art",
+      "styles": [
+        "pixel",
+        "fantasy"
+      ],
+      "tags": [
+        "2d",
+        "素材",
+        "角色",
+        "tileset",
+        "資料集"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "mixed; per-item rights not verified",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://huggingface.co/datasets/kaiqueramospessoal/itch-free-2d-assets",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "21.6 GB collection; aggregated licenses and creator permissions require source review. No mirroring.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "sonniss-gdc",
+      "name": "Sonniss GameAudioGDC",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "音效",
+        "sound",
+        "sfx",
+        "音訊",
+        "環境音",
+        "爆炸"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "custom end-user terms",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://sonniss.com/gameaudiogdc/",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Commercial project use advertised, no raw mirroring. https://sonniss.com/gdc-bundle-license/ . User acquires independently.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "kenney",
+      "name": "Kenney game assets portal",
+      "category": "art",
+      "styles": [
+        "minimal",
+        "pixel",
+        "fantasy"
+      ],
+      "tags": [
+        "素材",
+        "UI",
+        "音效",
+        "角色",
+        "免費",
+        "asset"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "per-pack verify",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://kenney.nl/assets",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Portal blocked to current search fetch. Use official package license before import; no claim of tested pack.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "opengameart",
+      "name": "OpenGameArt portal",
+      "category": "art",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "素材",
+        "美術",
+        "圖示",
+        "音效",
+        "角色"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "mixed per asset",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://opengameart.org/",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Portal fetch blocked; per-file license and attribution required.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "freesound",
+      "name": "Freesound",
+      "category": "audio",
+      "styles": [
+        "any"
+      ],
+      "tags": [
+        "音效",
+        "sfx",
+        "foley",
+        "環境音"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "mixed per recording",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://freesound.org/",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Discovery only; do not auto-download recordings. Confirm license, ownership and source author.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "kenney-ui",
+      "name": "Kenney UI Pack",
+      "category": "ui",
+      "styles": [
+        "minimal",
+        "fantasy",
+        "sci-fi"
+      ],
+      "tags": [
+        "UI",
+        "介面",
+        "HUD",
+        "按鈕",
+        "素材",
+        "button"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "CC0-1.0 per author pack page",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://kenney-assets.itch.io/ui-pack",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "400+ sprites in five colors; free/pay-what-you-want 1.1 MB. Package not downloaded; verify archive and record hash.",
+      "paths": [],
+      "dependencies": []
+    },
+    {
+      "id": "ninja-adventure",
+      "name": "Pixel-boy & AAA Ninja Adventure",
+      "category": "art",
+      "styles": [
+        "pixel"
+      ],
+      "tags": [
+        "像素",
+        "角色",
+        "地圖",
+        "動畫",
+        "sprite",
+        "素材"
+      ],
+      "engines": [
+        "any"
+      ],
+      "status": "reference",
+      "license": "CC0 per author pack page",
+      "commercial": "review",
+      "redistribution": "not-bundled",
+      "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+      "revision": null,
+      "stars": null,
+      "checked": "2026-12-31",
+      "reason": "Popular complete modular top-down art pack; includes music so do not download whole archive automatically. Source-only; choose graphics separately.",
+      "paths": [],
+      "dependencies": []
+    }
+  ],
+  "files": {
+    "vendor/proton/LICENSE": {
+      "sha256": "8c84c176332fce44c4267bbd48fe9311bfb4a4d3dd9050df0216622d114ca49a",
+      "bytes": 1067
+    },
+    "vendor/proton/proton.min.js": {
+      "sha256": "0ae13997f090cbf3fdee4e718bb075c70e512995413cf9051de9cca7612fe186",
+      "bytes": 64768
+    },
+    "vendor/pixelfx/DEPENDENCY-LICENSES.txt": {
+      "sha256": "1e6ec0aa3d3d8fc40124a81e981a1284e6bb8a2f68e6a9a5db6f2832b4d72973",
+      "bytes": 2139
+    },
+    "vendor/pixelfx/LICENSE": {
+      "sha256": "0a77565a50c3462831244452f129c38d2adc4fd07897cbeba8adc943f958604e",
+      "bytes": 1093
+    },
+    "vendor/pixelfx/NOTICE.md": {
+      "sha256": "d12932473f98b1a3f0b5820ae23d568b52e39294ba7c2d60c0649a93a808af3b",
+      "bytes": 620
+    },
+    "vendor/pixelfx/src/core/act.js": {
+      "sha256": "b4fdeaf8af30c709748bb221c3b3854cc0438f2ce6c6d99f0324e3b3701b9f71",
+      "bytes": 24016
+    },
+    "vendor/pixelfx/src/core/actor.js": {
+      "sha256": "5c867a24a88e93520d020b77190f12db265eb8fc357136ce3d92de05e19e63c2",
+      "bytes": 4375
+    },
+    "vendor/pixelfx/src/core/chain.js": {
+      "sha256": "5014a0eae326f1855f5e320308ad370dbc342d2f1051df3665866401956bfef9",
+      "bytes": 2137
+    },
+    "vendor/pixelfx/src/core/color.js": {
+      "sha256": "4e63f3074df7c1e138f721959858d12e4f6ccc2bf4f8e98c576efbae51241e54",
+      "bytes": 5283
+    },
+    "vendor/pixelfx/src/core/font.js": {
+      "sha256": "c094f1d3a9f94478a255f1cc81aa7ccd2c2ba7a97fc1227a29d268acc1f2ec7c",
+      "bytes": 5399
+    },
+    "vendor/pixelfx/src/core/fx.js": {
+      "sha256": "a959c5f7b1c15ba8e07cb26e5b1ccc0bce0aef54ca14cf01f9d6e794cf4e5a0b",
+      "bytes": 5107
+    },
+    "vendor/pixelfx/src/core/index.js": {
+      "sha256": "ef5966a6365dbbe8a990867b6c7f3fc61922428e5f2e61262a3a430c119bf02d",
+      "bytes": 908
+    },
+    "vendor/pixelfx/src/core/math.js": {
+      "sha256": "da45e1ed43f7d119dd80fbe97c7de2b35b4ea95dea8781671c296ee5942ac0bc",
+      "bytes": 6102
+    },
+    "vendor/pixelfx/src/core/painter.js": {
+      "sha256": "5b8ada6a25cdf1e63ae3684cc56276c61306558dc0a3a827a6a39ab038f74681",
+      "bytes": 16717
+    },
+    "vendor/pixelfx/src/core/particles.js": {
+      "sha256": "867e58baf522278b4aad383c7224c599cff9ba93268b5eac9485a39a3809477b",
+      "bytes": 3242
+    },
+    "vendor/pixelfx/src/core/poses.js": {
+      "sha256": "829f9b59ac883061afb9e952d6b608363ec7678bd00b026c538046685af88139",
+      "bytes": 2236
+    },
+    "vendor/pixelfx/src/core/rig.js": {
+      "sha256": "5af3f455b18f9feb9f060732fb457529c6c76975a309c72171aa4e88b31aa70c",
+      "bytes": 28452
+    },
+    "vendor/pixelfx/src/core/scene.js": {
+      "sha256": "520a465f771829162dde114880224eb30efbab3cff859cb8a24a28e49d8e198c",
+      "bytes": 1683
+    },
+    "vendor/pixelfx/src/core/shapes.js": {
+      "sha256": "3e28f77e25b3083949f083c74304ead6826b7b1da20a658ccb114ab531fc8898",
+      "bytes": 2225
+    },
+    "vendor/pixelfx/src/core/sim.js": {
+      "sha256": "517febe05b72de9d07e3596c019b9bb01e1f97a74089a30fa80e9e98849ba4b0",
+      "bytes": 19530
+    },
+    "vendor/pixelfx/src/fx/arcane/_lib.js": {
+      "sha256": "08615fc869f6b6a171f630fdccc42696cb14639ec7ccb93bc350130549bcf37a",
+      "bytes": 8608
+    },
+    "vendor/pixelfx/src/fx/arcane/rune-circle.js": {
+      "sha256": "30ba86abbcc1e2bb2a35b94acb0e4f2830a1fe0b22b663ec9961a1e8bfceb062",
+      "bytes": 5245
+    },
+    "vendor/pixelfx/src/fx/explosions/_lib.js": {
+      "sha256": "3571c77ac617a36b6dd1c4c3b6f4c157dc317ca0033139fe460a737b004d936c",
+      "bytes": 23224
+    },
+    "vendor/pixelfx/src/fx/explosions/plasma-explosion.js": {
+      "sha256": "28856fa225a4259423721458785ab5305785ae283da6d94f78cc6b2eae3dd771",
+      "bytes": 6246
+    },
+    "vendor/pixelfx/src/fx/fire/_lib.js": {
+      "sha256": "ffa1d5e92b65c7bbac94baa63a0f1dff9feb249c084552ed149876bcf42191da",
+      "bytes": 17250
+    },
+    "vendor/pixelfx/src/fx/fire/fireball.js": {
+      "sha256": "22b286d2632742216940e775a931a91d3bbe3ef914bc150b70b041dbe5e02bb4",
+      "bytes": 6070
+    },
+    "vendor/pixelfx/src/fx/holy/_lib.js": {
+      "sha256": "6768e3763ff7c5d5294308cb92137319a979ff365881dc3b101f3f2a01e6ec27",
+      "bytes": 8983
+    },
+    "vendor/pixelfx/src/fx/holy/heal.js": {
+      "sha256": "534929f686943027954b5501e42e42b689db50483370a4a927e53e50c48a6bbc",
+      "bytes": 8798
+    },
+    "vendor/pixelfx/src/fx/lightning/_lib.js": {
+      "sha256": "6fa0eba00e706590865c0cadbcb0c79b07ae934f0f40dbf72426e45b51ccf487",
+      "bytes": 10421
+    },
+    "vendor/pixelfx/src/fx/lightning/lightning-strike.js": {
+      "sha256": "bbb6485615807a740df19f5196a81c033f938fc7081deefeb750d941790fddec",
+      "bytes": 14169
+    },
+    "vendor/pixelfx/src/fx/melee/sword-slash.js": {
+      "sha256": "3abcde4466df41bddd1da0c9c9824aa2450185de39c61c3b7d156272dcc9327a",
+      "bytes": 6587
+    },
+    "packs/vfx/cinematic.js": {
+      "sha256": "c5a5c1ee4abc32e469cf19611c4108a610825f63b15f34f4ea7dcab7b4604161",
+      "bytes": 6808
+    },
+    "packs/vfx/pixel.js": {
+      "sha256": "6f32ad7135542e736585cad3562a456210417dc1542cdecb0b1598393ce4f0c2",
+      "bytes": 1385
+    },
+    "packs/atlases/README.md": {
+      "sha256": "ecaa20a632208027201d4bccb6fe4f5398db719f4ac89734f3b04db889deb0da",
+      "bytes": 1126
+    },
+    "packs/atlases/slash.json": {
+      "sha256": "73697431ecce9d9cc6d989744e76cd450e1a0b7a07f0f19ada4b5dc2ac46985c",
+      "bytes": 3190
+    },
+    "packs/atlases/slash.png": {
+      "sha256": "5d93dfd31452a0277482713a2c62321f6d89834b229fee0cf1c606606c17140c",
+      "bytes": 61170
+    },
+    "tools/bake-atlases.mjs": {
+      "sha256": "f2c9c609b13d8cc793cbe2ec936eafd499a1a94f7430b0a64400dfdb719b4a2f",
+      "bytes": 2543
+    },
+    "vendor/game-icons/ATTRIBUTION.md": {
+      "sha256": "49e6703a6b4ac08ae0d6c1e29306f7cc763a161d7ec8587cb860460e67df9e34",
+      "bytes": 400
+    },
+    "vendor/game-icons/README.md": {
+      "sha256": "b429361fa8b4578472a6c347e30965357ff94a3de2528e1e92fe979037936eff",
+      "bytes": 1580
+    },
+    "vendor/game-icons/license.txt": {
+      "sha256": "fac95252798668fab5ea2cb08338f2ebc6bf894a72b19a15af1ca62f0a6d2e79",
+      "bytes": 1421
+    },
+    "vendor/game-icons/lorc/broadsword.svg": {
+      "sha256": "37eda3d1e9c41d2389ed28e163472672391df6bd4e02b6e36e8acc37087e5079",
+      "bytes": 1314
+    },
+    "vendor/game-icons/lorc/checked-shield.svg": {
+      "sha256": "9bbb465f5272eae12dfa536a31f0204eb6d65259607db5e86618d55881c945a0",
+      "bytes": 631
+    },
+    "vendor/game-icons/lorc/crossed-swords.svg": {
+      "sha256": "d977de17aa347c15a311e96ee4c7194837e47d119d2b5a06bc1dbbd2cd1a92f2",
+      "bytes": 1254
+    },
+    "vendor/game-icons/lorc/crystal-shine.svg": {
+      "sha256": "ee651db337fd64985f237ffd3bbac536887b4d2575b4668154ce23f6b113dca4",
+      "bytes": 2484
+    },
+    "vendor/game-icons/lorc/fireball.svg": {
+      "sha256": "06fc4f76d5b1144830eda7c98c53b66262718d4bc18c2de121ab82256dd4eefb",
+      "bytes": 4564
+    },
+    "vendor/game-icons/lorc/gem-pendant.svg": {
+      "sha256": "5224142c4f61a7152c1b6fc63020ebb709762bd1ac24fc1c6ccd819ba8943ef7",
+      "bytes": 3355
+    },
+    "vendor/game-icons/lorc/heart-bottle.svg": {
+      "sha256": "864b3347d92a403416797b1e818e70af985fc6d39f4ec73e9bdbe7cdd52b5607",
+      "bytes": 1371
+    },
+    "vendor/game-icons/lorc/lightning-branches.svg": {
+      "sha256": "327a81a54dfe041fed7c1729623c7d4b5f1354ce88722745b280c3dd70d4f940",
+      "bytes": 1871
+    },
+    "vendor/game-icons/lorc/magic-swirl.svg": {
+      "sha256": "0caf11370169ccf706b8ff1beb6ac9f7d3246ac770063c654dd42df0f592addd",
+      "bytes": 1273
+    },
+    "vendor/game-icons/lorc/sword-wound.svg": {
+      "sha256": "8d2ea099a988cb1ac0a5216bb1bc671c9e5f20152ede2189ecb3e83fae0955c8",
+      "bytes": 1063
+    },
+    "vendor/game-icons/lorc/wingfoot.svg": {
+      "sha256": "958feb8dfe6dbdb7866261d439098bde995f9ec501d8d9bf6ce8b702869c17f6",
+      "bytes": 1480
+    },
+    "vendor/nieobie/LICENSE": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048
+    },
+    "vendor/nieobie/README.md": {
+      "sha256": "553d6e4a70b06ea4202f1544c6539e250d0e0e5ef56ff780d00c5f7a16d077b3",
+      "bytes": 3109
+    },
+    "vendor/nieobie/svg/no-padding/1-game/heart-break.svg": {
+      "sha256": "50fc0c6f1eeb55d80d00c2421cc77052bb3675ab5802b8221ade740e8c10e29c",
+      "bytes": 743
+    },
+    "vendor/nieobie/svg/no-padding/1-game/heart.svg": {
+      "sha256": "13fe221c9d2ab03f82918b5f5d8a4841687bb2baa4adb4e786468f45ad4bee29",
+      "bytes": 320
+    },
+    "vendor/nieobie/svg/no-padding/1-game/hearts.svg": {
+      "sha256": "42f3b89c83bda382d08704a76daf384dce4683005dec1bac5c25e63242850511",
+      "bytes": 437
+    },
+    "vendor/nieobie/svg/no-padding/12-misc/five-pointed-star.svg": {
+      "sha256": "6d1c62767bf82f7e08fb6a4d57ce8af81e9324656ffc1ee63c71885b6c31b83a",
+      "bytes": 870
+    },
+    "vendor/nieobie/svg/no-padding/12-misc/four-pointed-star.svg": {
+      "sha256": "29ff6cde500dfe9e4b7699a6ad3d1bb621fc3cd6a9e6a0731a8c183b6a0279fc",
+      "bytes": 731
+    },
+    "vendor/nieobie/svg/no-padding/2-items/chest.svg": {
+      "sha256": "ee3d77bf6b9e57d1ffc395331b88724ae996cd90e49ea38bfe697683ee15c7fd",
+      "bytes": 775
+    },
+    "vendor/nieobie/svg/no-padding/2-items/coin.svg": {
+      "sha256": "685792535f372288cdd40f798ae1ec9b7419f9499a21392d4edae2d4fff9a144",
+      "bytes": 372
+    },
+    "vendor/nieobie/svg/no-padding/2-items/star-coin.svg": {
+      "sha256": "6e233c4db06b46b78cc7be96aad3f7237d79c25f6c716fb9d04663b884c677b8",
+      "bytes": 738
+    },
+    "vendor/nieobie/svg/no-padding/3-gear/bow.svg": {
+      "sha256": "78c95845b11ce6473bc072d4a7dcafb5d75c65c9d3bbf7861e4a59e3b9fdd4e4",
+      "bytes": 712
+    },
+    "vendor/nieobie/svg/no-padding/3-gear/broadsword.svg": {
+      "sha256": "4a6c5ee65456c9ba89e376fd414ab5ce8f70c4b4982559bf11a8649a6c792c95",
+      "bytes": 346
+    },
+    "vendor/nieobie/svg/no-padding/3-gear/crown.svg": {
+      "sha256": "3f404c1dad5ab83ecec77468c7d58387e86c6dd8867e3b5950069bf29788b65b",
+      "bytes": 740
+    },
+    "vendor/nieobie/svg/no-padding/3-gear/dagger.svg": {
+      "sha256": "95b8b6a56be65736638d751df2c32ffb5c82b4d310cd589a5c332bd38c1fc87f",
+      "bytes": 364
+    },
+    "vendor/nieobie/svg/no-padding/3-gear/shield-02.svg": {
+      "sha256": "ba62a5f5f6d73ede22bf270b713ccc49a48b7f73a33678b60808665b6445736d",
+      "bytes": 397
+    },
+    "vendor/nieobie/svg/no-padding/3-gear/shield.svg": {
+      "sha256": "d45c4a732159c3c44be77a4e156a4f88d6749016ca9f01e96b6a1d1643833418",
+      "bytes": 400
+    },
+    "vendor/sparklin/LICENSE.txt": {
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "bytes": 6555
+    },
+    "vendor/sparklin/README.md": {
+      "sha256": "210e3d9edc0530c8893d28ebc8e65f0285144aad4f0ba556f2ba5c18aa0e033e",
+      "bytes": 3743
+    },
+    "vendor/sparklin/medieval-fantasy/hud/empty-heart.png": {
+      "sha256": "2a35e2219816d1640a5071e322a60961242838e62650e98a4f231e0e96eea68f",
+      "bytes": 2966
+    },
+    "vendor/sparklin/medieval-fantasy/hud/full-heart.png": {
+      "sha256": "3f3e68616c84e13f97a0a4bf2b0dcc4f9a7bac9b61f9333014914e2ccb8cd77f",
+      "bytes": 2995
+    },
+    "vendor/sparklin/medieval-fantasy/hud/life-box-empty.png": {
+      "sha256": "3dcd05857f8be49a5fe06edadd6d9f7f91c710d703932675f297bc035afc3b91",
+      "bytes": 2810
+    },
+    "vendor/sparklin/medieval-fantasy/hud/life-box.png": {
+      "sha256": "eaaaf5521e8d0b77e493459307fb2a17f6c75d7c2841317e27d895ee01927123",
+      "bytes": 2815
+    },
+    "vendor/sparklin/medieval-fantasy/hud/little-box.png": {
+      "sha256": "127e6e41bac758ba84bb30c14c6c247c6377bf0904f12abb73f3306a24698860",
+      "bytes": 2870
+    },
+    "vendor/sparklin/medieval-fantasy/hud/medium-box.png": {
+      "sha256": "7ffdbb388f0860b6b37fbf28a2f76721edfe1b0dda719a459f7a56fd16e5915a",
+      "bytes": 2967
+    },
+    "vendor/sparklin/ninja-adventure/hud/arrow.png": {
+      "sha256": "ab506b7e1653118ed26cad71b124febd5398e6b51b8201a8a5b64790e7cff799",
+      "bytes": 2942
+    },
+    "vendor/sparklin/ninja-adventure/hud/dialogue-bubble.png": {
+      "sha256": "d0f6c501799452e120f62faa9ec4f9a09f1ae59ded5ab3eab2a827921d92a70a",
+      "bytes": 3227
+    },
+    "vendor/sparklin/ninja-adventure/hud/faceset-box.png": {
+      "sha256": "0c373fbf3f1c71c2e93bb1ae4c87cd72846f5d5be51e2e0404c7c336720bfcb6",
+      "bytes": 3038
+    },
+    "vendor/sparklin/ninja-adventure/hud/heart.png": {
+      "sha256": "35dc3aff065fcef9f2aa231fc8347b136802cb211f5975e304557d8d5a8d14d3",
+      "bytes": 3204
+    },
+    "vendor/sparklin/ninja-adventure/hud/no-button.png": {
+      "sha256": "3ab91afa803d4c8f24af744c9686c82f46f039fe8e3acdc98192621c1640f833",
+      "bytes": 3001
+    },
+    "vendor/sparklin/ninja-adventure/hud/yes-button.png": {
+      "sha256": "adf9235f1d0ece6e6676c59e0ce0ec12a969e469178ab0857c3ea08ffecb07ee",
+      "bytes": 3023
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/bar-end.png": {
+      "sha256": "18ad1a44016cbe3a0414f166032a913dd9e0ccdcad9a88dc116763843e73c935",
+      "bytes": 2830
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/bar-middle.png": {
+      "sha256": "357c67bb0cd61baae53c926b2951f2957ca814bb56417e32ffd34388081aa540",
+      "bytes": 2815
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/bar-start.png": {
+      "sha256": "f96fb9d7cb6a026173065cd7ebc15880fddacc9d402e00ddb1dc3123490f3e90",
+      "bytes": 2812
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/inventory-case.png": {
+      "sha256": "745986524eff4151b0b39392b15a04ea7245402c47c066e7ea88d989d6378658",
+      "bytes": 3082
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/inventory-left.png": {
+      "sha256": "474625b3770b196417ac127a75768a8e21cf16e1f55d27c1b6d82df46fcb78a4",
+      "bytes": 3137
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/inventory-middle.png": {
+      "sha256": "7232c4ce4b0e070c69aae108b65a943837cf4f59cad5eb66b4293cf27ba7cfbf",
+      "bytes": 3052
+    },
+    "vendor/sparklin/prehistoric-platformer/hud/inventory-right.png": {
+      "sha256": "0581994414868108f87fbd139ece04db3e074af2eddbe5693721aa6066f8714b",
+      "bytes": 3161
+    },
+    "vendor/sparklin/rpg-battle-system/HUD/arrow-down.png": {
+      "sha256": "e448ad6153e760e5551b346a9a035ad7d5ad1ad64ee3d3d0c3145cfd7ebbd551",
+      "bytes": 2818
+    },
+    "vendor/sparklin/rpg-battle-system/HUD/arrow-left.png": {
+      "sha256": "6089712f3990b1400d61214916c86f452e5a8241491b887a4215a1a4a9361fd8",
+      "bytes": 2821
+    },
+    "vendor/sparklin/rpg-battle-system/HUD/arrow-right.png": {
+      "sha256": "d9062e3f97fefe264d3d822765842d3b9d9484cc1cfd3fe6decf2cfb87d5f20e",
+      "bytes": 2817
+    },
+    "vendor/sparklin/rpg-battle-system/HUD/arrow-up.png": {
+      "sha256": "a75edc50cb9746fa6d536faab7f53afaf1eeb5c64c32f8b2df11dd4d9fa3304a",
+      "bytes": 2818
+    },
+    "packs/ui/themes.css": {
+      "sha256": "54ed822f324d10cf17b3564ffd49f547c25cde851dbadc9888822ea4b3898be3",
+      "bytes": 3168
+    },
+    "vendor/howler/LICENSE.md": {
+      "sha256": "0ad5aef7beeb552832fe01db1c46933f948dfe5da35017bd0efa0006ffd2ced9",
+      "bytes": 1088
+    },
+    "vendor/howler/howler.core.min.js": {
+      "sha256": "e7b836445d8c44bddc99b7678fa336a9d5c5ede27cc709c5fae8b1748ba7431b",
+      "bytes": 26924
+    },
+    "vendor/jsfxr/UNLICENSE": {
+      "sha256": "7b30c10d168b77d43ddaa3269e7bef3e1a9dd68a54a5f23f1630a653d7e2e2f4",
+      "bytes": 1211
+    },
+    "vendor/jsfxr/riffwave.js": {
+      "sha256": "ab3cea2bd157746d7b01b440a38d1eefc0c7b3bcb464b5aa80ccbd66be4daaec",
+      "bytes": 5447
+    },
+    "vendor/jsfxr/sfxr.js": {
+      "sha256": "6095a6358e654bc3ffd55d9ccecf694f187953d78b1391ee2823a6fcb92551c5",
+      "bytes": 35898
+    },
+    "packs/audio/mixer.js": {
+      "sha256": "dea229f6853a1675b41f3078274b99d442222f51e0f2dfeb5c5116f2a262d777",
+      "bytes": 8004
+    }
+  }
+}
